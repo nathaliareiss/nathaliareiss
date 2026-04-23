@@ -1,6 +1,6 @@
 # Hi, I'm Nathália 👋
 
-💻 Frontend Developer
+💻 Fullstack
 🚀 Focused on React and modern web applications
 
 
